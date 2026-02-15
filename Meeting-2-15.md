@@ -1,5 +1,4 @@
 <h3>Members Present</h3>
-
 <h4>Dean Patterson</h4>
 <h5>Dalton Washington</h5>
 <h6>Pragati Gautam</h6>
