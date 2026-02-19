@@ -18,7 +18,7 @@
 <p>Blocked by- Further discussion of features needed </p> 
 <br/>
 
-<h4>Dalton Wash</h4>
+<h4>Dalton Washington</h4>
 <p>Working on- User Stories</p> 
 <p>Finished- 2.2</p> 
 <p>Blocked by- Further discussion of features needed </p> 
