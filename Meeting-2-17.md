@@ -11,7 +11,7 @@
 <br/>
 
 <h4>Dalton Washington</h4>
-<p>Working on- Seller Page and Subpage(s)</p> 
+<p>Sprint 3 task- Seller Page and Subpage(s)</p> 
 <br/>
 
 <p>Zacch will work on the login page and </p>
