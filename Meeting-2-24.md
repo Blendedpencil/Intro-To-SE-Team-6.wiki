@@ -1,20 +1,20 @@
-<h4>Members Present</h4>
+<h3>Members Present</h3>
 
-<p>Dean Patterson</p>
+<h4>Dean Patterson</h4>
 <p>Working on: Skeleton pages, Create new account, merging branches together and to main</p>
 <p>Finished: admin skeletons</p>
-
-<p>Dalton Washington</p>
+<br>
+<h4>Dalton Washington</h4>
 <p>Working on: skeleton pages, functional create account</p>
 <p>Finished: seller skeletons</p>
 <p>Blocked by: merging branches together and to main</p>
-
-<p>Zaccheus Little</p>
+<br>
+<h4>Zaccheus Little</h4>
 <p>Working on: Authentication + Authorization</p>
 <p>Finished: Django framework, login skeleton</p>
 <p>Blocked by: merging branches together and to main</p>
-
-<p>Pragati Gautam</p>
+<br>
+<h4>Pragati Gautam</h4>
 <p>Working on: skeleton pages, functional create account</p>
 <p>Finished: buyer skeletons</p>
 <p>Blocked by: merging branches together and to main</p>
