@@ -1,7 +1,7 @@
 <h3>Members Present</h3>
 
 <h4>Dean Patterson</h4>
-<p>Working on: Skeleton pages, Create new account, merging branches together and to main</p>
+<p>Working on: Skeleton pages, Seller create new listing, merging branches together and to main</p>
 <p>Finished: admin skeletons</p>
 <br>
 <h4>Dalton Washington</h4>
